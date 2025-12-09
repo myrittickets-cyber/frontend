@@ -1,0 +1,756 @@
+/* Checkout Page Styles */
+.checkout-page {
+    min-height: 100vh;
+    background: #f8f9fa;
+    padding: 40px 20px;
+}
+
+.checkout-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.checkout-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.checkout-header h1 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #1f4179;
+    margin-bottom: 8px;
+}
+
+.checkout-header p {
+    font-size: 16px;
+    color: #666;
+}
+
+/* Two Column Layout */
+.checkout-layout {
+    display: grid;
+    grid-template-columns: 1fr 400px;
+    gap: 32px;
+    align-items: start;
+}
+
+/* Left Side - Form */
+.checkout-form-section {
+    background: white;
+    border-radius: 16px;
+    padding: 32px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.form-section {
+    margin-bottom: 32px;
+}
+
+.form-section h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1f4179;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 14px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.required {
+    color: #ee7237;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid #e5e5e5;
+    border-radius: 8px;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    outline: none;
+    border-color: #ee7237;
+    box-shadow: 0 0 0 3px rgba(238, 114, 55, 0.1);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+/* Delivery Options */
+.delivery-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.delivery-option {
+    padding: 20px;
+    border: 2px solid #e5e5e5;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: block;
+}
+
+.delivery-option:hover {
+    border-color: #ee7237;
+    background: #fff5f0;
+}
+
+.delivery-option.selected {
+    border-color: #ee7237;
+    background: #fff5f0;
+}
+
+.delivery-option input[type="radio"] {
+    display: none;
+}
+
+.option-content {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-weight: 600;
+}
+
+.option-content .icon {
+    font-size: 24px;
+}
+
+/* Form Actions */
+.form-actions {
+    display: flex;
+    gap: 16px;
+    margin-top: 32px;
+    padding-top: 24px;
+    border-top: 2px solid #f0f0f0;
+}
+
+.form-actions .btn {
+    flex: 1;
+}
+
+/* Right Side - Order Summary */
+.order-summary-section {
+    position: sticky;
+    top: 100px;
+}
+
+.order-summary-card {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.order-summary-card h2 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #1f4179;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 2px solid #f0f0f0;
+}
+
+.order-items {
+    margin-bottom: 20px;
+}
+
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 16px 0;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.order-item:last-child {
+    border-bottom: none;
+}
+
+.item-info h4 {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 4px;
+}
+
+.item-type {
+    font-size: 13px;
+    color: #666;
+}
+
+.item-pricing {
+    text-align: right;
+}
+
+.qty {
+    font-size: 13px;
+    color: #666;
+    margin-right: 8px;
+}
+
+.price {
+    font-size: 15px;
+    font-weight: 600;
+    color: #333;
+}
+
+.order-total {
+    padding-top: 16px;
+    border-top: 2px solid #f0f0f0;
+}
+
+.total-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 15px;
+}
+
+.grand-total {
+    font-size: 18px;
+    font-weight: 700;
+    color: #ee7237;
+    padding-top: 12px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.order-note {
+    margin-top: 20px;
+    padding: 16px;
+    background: #f8f9fa;
+    border-radius: 8px;
+    font-size: 13px;
+    color: #666;
+}
+
+/* Invoice Styles */
+.invoice-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.invoice-card {
+    background: white;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+}
+
+.invoice-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.invoice-header h1 {
+    font-size: 32px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.invoice-header p {
+    font-size: 16px;
+    opacity: 0.9;
+}
+
+.invoice-content {
+    padding: 40px;
+}
+
+.invoice-brand {
+    text-align: center;
+    margin-bottom: 32px;
+}
+
+.invoice-brand h2 {
+    font-size: 28px;
+    font-weight: 800;
+    color: #1f4179;
+    margin-bottom: 4px;
+}
+
+.invoice-brand p {
+    font-size: 14px;
+    color: #666;
+}
+
+.invoice-info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    margin-bottom: 32px;
+    padding: 20px;
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+
+.info-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.info-item .label {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.info-item .value {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+}
+
+.invoice-section {
+    margin-bottom: 32px;
+}
+
+.invoice-section h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f4179;
+    margin-bottom: 16px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+}
+
+.details-grid div {
+    font-size: 14px;
+    color: #333;
+}
+
+.invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+.invoice-table th,
+.invoice-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.invoice-table th {
+    background: #f8f9fa;
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+.invoice-table td {
+    font-size: 14px;
+}
+
+.invoice-table .item-type {
+    font-size: 12px;
+    color: #666;
+}
+
+.invoice-table tfoot tr {
+    background: #f8f9fa;
+    font-weight: 700;
+}
+
+.invoice-table tfoot td {
+    font-size: 16px;
+    color: #ee7237;
+    border-bottom: none;
+}
+
+.payment-success {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    border-radius: 12px;
+    margin-bottom: 32px;
+}
+
+.success-icon {
+    width: 48px;
+    height: 48px;
+    background: #28a745;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.payment-success h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #155724;
+    margin-bottom: 4px;
+}
+
+.payment-success p {
+    font-size: 14px;
+    color: #155724;
+    margin: 0;
+}
+
+.invoice-footer {
+    text-align: center;
+    padding: 24px;
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+
+.invoice-footer p {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.invoice-actions {
+    display: flex;
+    gap: 16px;
+    padding: 24px 40px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.invoice-actions .btn {
+    flex: 1;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .order-summary-section {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .checkout-page {
+        padding: 20px 16px;
+    }
+
+    .checkout-form-section,
+    .invoice-content {
+        padding: 24px;
+    }
+
+    .form-row,
+    .delivery-options,
+    .details-grid,
+    .invoice-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions,
+    .invoice-actions {
+        flex-direction: column;
+    }
+
+    .invoice-table {
+        font-size: 12px;
+    }
+
+    .invoice-table th,
+    .invoice-table td {
+        padding: 8px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .checkout-page {
+        background: white;
+    }
+
+    .invoice-actions {
+        display: none;
+    }
+
+}
+
+.info-item .label {
+    font-size: 12px;
+    color: #666;
+    margin-bottom: 4px;
+}
+
+.info-item .value {
+    font-size: 16px;
+    font-weight: 700;
+    color: #333;
+}
+
+.invoice-section {
+    margin-bottom: 32px;
+}
+
+.invoice-section h3 {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1f4179;
+    margin-bottom: 16px;
+}
+
+.details-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    padding: 20px;
+    background: white;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+}
+
+.details-grid div {
+    font-size: 14px;
+    color: #333;
+}
+
+.invoice-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 16px;
+}
+
+.invoice-table th,
+.invoice-table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.invoice-table th {
+    background: #f8f9fa;
+    font-weight: 600;
+    font-size: 14px;
+    color: #333;
+}
+
+.invoice-table td {
+    font-size: 14px;
+}
+
+.invoice-table .item-type {
+    font-size: 12px;
+    color: #666;
+}
+
+.invoice-table tfoot tr {
+    background: #f8f9fa;
+    font-weight: 700;
+}
+
+.invoice-table tfoot td {
+    font-size: 16px;
+    color: #ee7237;
+    border-bottom: none;
+}
+
+.payment-success {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px;
+    background: #d4edda;
+    border: 1px solid #c3e6cb;
+    border-radius: 12px;
+    margin-bottom: 32px;
+}
+
+.success-icon {
+    width: 48px;
+    height: 48px;
+    background: #28a745;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.payment-success h4 {
+    font-size: 16px;
+    font-weight: 700;
+    color: #155724;
+    margin-bottom: 4px;
+}
+
+.payment-success p {
+    font-size: 14px;
+    color: #155724;
+    margin: 0;
+}
+
+.invoice-footer {
+    text-align: center;
+    padding: 24px;
+    background: #f8f9fa;
+    border-radius: 12px;
+}
+
+.invoice-footer p {
+    margin: 0 0 8px 0;
+    font-size: 14px;
+    color: #666;
+}
+
+.invoice-actions {
+    display: flex;
+    gap: 16px;
+    padding: 24px 40px;
+    border-top: 1px solid #e5e5e5;
+}
+
+.invoice-actions .btn {
+    flex: 1;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .checkout-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .order-summary-section {
+        position: static;
+    }
+}
+
+@media (max-width: 768px) {
+    .checkout-page {
+        padding: 20px 16px;
+    }
+
+    .checkout-form-section,
+    .invoice-content {
+        padding: 24px;
+    }
+
+    .form-row,
+    .delivery-options,
+    .details-grid,
+    .invoice-info-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-actions,
+    .invoice-actions {
+        flex-direction: column;
+    }
+
+    .invoice-table {
+        font-size: 12px;
+    }
+
+    .invoice-table th,
+    .invoice-table td {
+        padding: 8px;
+    }
+}
+
+/* Print Styles */
+@media print {
+    .checkout-page {
+        background: white;
+    }
+
+    .invoice-actions {
+        display: none;
+    }
+
+    .invoice-card {
+        box-shadow: none;
+    }
+}
+
+/* Success Modal */
+.success-modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.75);
+    display: flex;
+    align-items: center;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.success-modal h2 {
+    font-size: 32px;
+    font-weight: 700;
+    color: #28a745;
+    margin: 0 0 12px 0;
+}
+
+.success-modal p {
+    font-size: 18px;
+    color: #666;
+    margin: 0;
+}
